@@ -9,7 +9,7 @@ const apiKey ="b8e98d4003c83ee5d1b4e6bb39f1731a ";
 const lat = -178252;
 const lon = 31.0335;
 
-async function api(fetch) {
+async function apiFetch() {
 
     const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey};`
     const forecastUrl =`https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey};`

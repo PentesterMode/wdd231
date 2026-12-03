@@ -18,6 +18,11 @@
         gap: 1rem;
 
     }
+    .discover-card figure {
+        grid-area: image;
+        width: 300px;
+        margin: 0;
+    }
     footer{
         flex-direction: row;
         justify-content: space-between;
@@ -39,4 +44,33 @@
     .spotlight-card{
         margin-bottom: 0;
     }
+    #discover-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas: 
+            "card1 card2"
+            "card3 card4"
+            "card5 card6"
+            "card7 card8";
+        gap:1.5rem;
+    }
+
+
+    .discover-card {
+        display: grid;
+        grid-template-columns: 220px minmax(0 1fr);
+        grid-template-areas: 
+            "image title"
+            "image address"
+            "image description"
+            "image button";
+        column-gap: 1rem;   
+        row-gap: 0.4rem;
+        align-items: start; 
+    }
+    .discover-card h2 {grid-area: title;}
+    .discover-card address {grid-area: address;}
+    .discover-card p {grid-area: description;}
+    .discover-card .learn-more-btn { grid-area: button;}
 }
+

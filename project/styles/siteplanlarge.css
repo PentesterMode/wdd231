@@ -1,0 +1,13 @@
+main{
+    max-width: 1000px;
+    padding: 0.2rem;
+
+}
+wireframe-grid {
+    gap: 1.5rem;
+}
+.wireframe-grid figure img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}

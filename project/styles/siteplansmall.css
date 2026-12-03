@@ -1,0 +1,97 @@
+:root {
+    --primary-color: #4a1942;
+    --bg-color: #FAF6F2;
+    --accent-color: #C89D54;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+body {
+    font-family: 'Lato', sans-serif;
+    background: var(--bg-color);
+    color: var(--primary-color);
+    line-height: 1.6;
+    align-items: center;
+}
+header, footer {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    text-align: center;
+    padding: 1.5rem 1 rem;
+}
+
+h1,  h2, .heading-sample {
+    font-family: 'Playfair Display', serif;
+}
+h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.75rem;
+}
+main {
+    max-width: 900px;
+    margin: 1.5rem;
+    padding: 0 1rem;
+    display: grid;
+    
+}
+section {
+    background-color: var(--bg-color);
+    border: 1px solid var(--primary-color);
+    border-left: 5px solid var(--accent-color);
+    border-radius: 6px;
+    padding: 1.25rem;
+}
+ul {
+    padding-left: 1.25rem;
+}
+.color-grid, wireframe-grid {
+    display: grid;
+    grid-template-columns: repeat(autofit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 0.75rem;
+ 
+}
+.swatch {
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--primary-color);
+}
+.primary-swatch {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+.background-swatch {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+}
+.accent-swatch {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+figure {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+
+}
+figure img {
+    width: 100%;
+    max-width: 240px;
+    height:auto;
+    border: 1px solid var(--primary-color);
+
+}
+figcaption {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 0.4rem;
+    max-width: 280px;
+    height: auto;
+}
+

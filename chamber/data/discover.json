@@ -1,0 +1,54 @@
+[
+    {
+        "name": "Mukuvisi Woodlands",
+        "address": "160 Glenara Ave South, Hillside, Harare",
+        "description": "Lovers of nature get to experience the beauty to a watery scene and beautiful gardens.",
+        "image": "images/mukuvisi.webp"
+    },
+    {
+        "name": "National Art Gallery of Zimbabwe",
+        "address": "20 Julius Nyerere Way, Harare",
+        "description": "A place filled with beautiful imagery hand painted by talented locals and sculptures rich in diverse traditions and the history of the country.",
+        "image": "images/art.webp"
+
+    },
+    {
+         "name": "National Botanic Gardens",
+        "address": "5th Street Extension,Alexandra Park, Harare",
+        "description": "A beautiful garden filled with a lot of activities to partake in like painting, can also be booked for special occassions like birthdays and weddings.",
+        "image": "images/botanical.webp"
+
+    },
+    {
+        "name": "Harare Gardens",
+        "address": "Between Julius Nyerere Way & Park Lane, Harare",
+        "description": "A beautiful park in the heart of Harare. A place to take beautiful pictures as well as book for celebrations and a great space for artists to host their shows as well.",
+        "image": "images/hararegardens.webp"
+    },
+    {
+        "name": "Chapungu Sculpture Park",
+        "address": "1 Ariadane Road, Msasa, Harare",
+        "description": "Handcrafted, beautiful sculptures to be seen and one can also be taken through the process of maling these beautiful sculptures from stone. Shows the richness of talet in the city.",
+        "image": "images/sculpture.webp"
+    },
+    {
+        "name": "Doon Estate",
+        "address": "106 Coronation Avenue, Greendale, Harare",
+        "description": "A beautiful neighbourhood to behold. Houses are mostly owned by the affluent and rich in Harare. A very beautiful and serene area.",
+        "image": "images/doon.webp"
+    },
+    {
+        "name": "Wild Is Life Sanctuary",
+        "address": "242a Carrick Creagh Road, Borrowdale, Harare",
+        "description": "An experience of different animals in their natral habitat, game drives and camping allowed as long as it is supervised.",
+        "image": "images/wildlife.webp"
+    },
+    {
+        "name": "Avondale Shopping and Business Hub",
+        "address": "King George Road, Avondale Harare",
+        "description": "A shopping experience where everything is found. From jewellery to cllothes, grocery shopping, banks and every other thing. The pinnacle of the city.",
+        "image": "images/avondale.webp"
+    }
+
+
+]
