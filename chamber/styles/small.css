@@ -322,6 +322,7 @@ h1{
     font-style: normal;
     font-size: 0.95rem ;
     line-height: 1.45;
+    background-color: aqua;
 }
 .learn-more-btn {
     justify-self: start;
